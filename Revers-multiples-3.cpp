@@ -1,0 +1,42 @@
+// Revers Multiples:
+
+// for loop:
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n, m;
+    cin >> n >> m;
+    for (int i = n; i >= 1; i--)
+    {
+        if (i % m == 0)
+        {
+            cout << i << endl;
+        }
+    }
+    return 0;
+}
+
+
+
+// while loop:
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n, m;
+    cin >> n >> m;
+    int i = n;
+    while (i >= 1)
+    {
+        if (i % m == 0)
+        {
+
+            cout << i << endl;
+        }
+        i--;
+    }
+    return 0;
+}
