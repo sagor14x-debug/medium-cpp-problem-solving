@@ -1,5 +1,6 @@
 // inner loop and outer loop:
 
+// for loop:
 #include <iostream>
 using namespace std;
 
@@ -15,6 +16,28 @@ int main()
                  << endl
                  << endl;
         }
+    }
+    return 0;
+}
+
+// while loop:
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int week = 1;
+    while (week <= 4)
+    {
+        cout << "week = " << week << '\n';
+        int day = 1;
+        while (day <= 7)
+        {
+            cout << "   day = " << day << '\n';
+            day++;
+        }
+        week++;
     }
     return 0;
 }

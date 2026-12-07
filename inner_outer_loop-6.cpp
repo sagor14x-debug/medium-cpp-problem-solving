@@ -19,3 +19,23 @@ int main()
     }
     return 0;
 }
+
+
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int week = 1;
+    while (week <= 4)
+    {
+        cout << "week = " << week << '\n';
+        for (int day = 1; day <= 7; day++)
+        {
+            cout << "   day = " << day << '\n';
+        }
+        week++;
+    }
+    return 0;
+}
